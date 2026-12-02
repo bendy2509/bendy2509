@@ -43,7 +43,7 @@
   - 📊 Trained in <b>Data Science, Mathematics and AI</b> (FRST / UEH).<br>
   - 📚 Currently exploring advanced <b>Laravel</b>, <b>Django</b>, <b>Next.js</b>, <b>React Native</b> and <b>Kotlin</b>.<br>
   - 🤝 Training lead at <a href="https://codingclubhaiti.com/u/bendy-servilus-bs/13">Coding Club Cap-Haïtien</a>.<br>
-  - 🌍 Based in Haiti (Cap-Haïtien / Limonade), working in French and Haitian Creole.<br>
+  - 🌍 Based in Haiti (Cap-Haïtien / Limonade), working in French, Haitian Creole and English.<br>
   - ✍️ I write about what I learn and build on my <a href="https://bendyservilus.com/fr/blog">blog</a>.
 </p>
 
